@@ -31,6 +31,18 @@
 
 ## Скриншоты
 
+<p align="center">
+  <img src="./Screenshot_20261215_200123_%20.jpg" width="31%">
+  <img src="./Screenshot_20261215_200242_%20.jpg" width="31%">
+  <img src="./Screenshot_20261215_201140_%20.jpg" width="31%">
+</p>
+
+<p align="center">
+  <img src="./Screenshot_20261215_200331_%20.jpg" width="31%">
+  <img src="./Screenshot_20261215_200346_%20.jpg" width="31%">
+  <img src="./Screenshot_20261215_200251_%20.jpg" width="31%">
+</p>
+
 ## Личное остаётся личным
 
 Все данные хранятся на вашем устройстве.
